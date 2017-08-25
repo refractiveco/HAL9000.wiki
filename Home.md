@@ -1,1 +1,1 @@
-Welcome to the HAL9000 wiki!
+# Welcome to the HAL9000 wiki
